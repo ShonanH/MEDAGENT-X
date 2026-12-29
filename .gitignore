@@ -29,3 +29,8 @@ src/data/raw/
 src/data/processed/
 v2/experiments/exp*
 v2/artifactsLocal
+acm_trust_paper_revision/
+tmp/
+v2/outputs
+k8s/
+Dockerfile*
